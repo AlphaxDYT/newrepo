@@ -1,0 +1,899 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Al Amjad Perfumes — Luxury Arabian Fragrance House</title>
+  <meta name="description" content="Discover Al Amjad Perfumes — an Arabian luxury perfume house crafting timeless oud, amber, musk, rose, and saffron extraits de parfum.">
+  <meta property="og:title" content="Al Amjad Perfumes — Scents That Leave a Legacy">
+  <meta property="og:description" content="Discover timeless Arabian fragrances crafted to embody elegance, depth, and the essence of luxury.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#173828">
+
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/styles.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- A. Announcement Bar -->
+  <div class="announcement-bar" role="region" aria-label="House announcement">
+    <p class="announcement-bar__text">
+      Discover the art of Arabian perfumery<span class="announcement-bar__extra"><span class="announcement-bar__accent" aria-hidden="true">&middot;</span>Crafted in small macerated batches</span>
+    </p>
+  </div>
+
+  <!-- B. Navigation Bar -->
+  <header class="site-header" id="site-header">
+    <div class="container">
+      <nav class="navbar" aria-label="Primary navigation">
+        <div class="navbar__left">
+          <button
+            type="button"
+            class="hamburger-btn"
+            id="mobile-menu-open"
+            aria-label="Open navigation menu"
+            aria-expanded="false"
+            aria-controls="mobile-nav"
+          >
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+              <line x1="3" y1="7" x2="21" y2="7"></line>
+              <line x1="3" y1="12" x2="21" y2="12"></line>
+              <line x1="3" y1="17" x2="15" y2="17"></line>
+            </svg>
+          </button>
+
+          <ul class="navbar__links">
+            <li><a href="#home" class="navbar__link is-active">Home</a></li>
+            <li><a href="#collections" class="navbar__link">Collections</a></li>
+            <li><a href="#best-sellers" class="navbar__link">Best Sellers</a></li>
+          </ul>
+        </div>
+
+        <a href="#home" class="navbar__brand" aria-label="Al Amjad Perfumes Home">
+          <svg class="navbar__crest" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+            <rect x="3" y="3" width="34" height="34" stroke="currentColor" stroke-width="1.2" stroke-opacity="0.75"/>
+            <path d="M20 9L29 30H26L23.9 24.8H16.1L14 30H11L20 9ZM20 14.7L17.2 22.2H22.8L20 14.7Z" fill="currentColor"/>
+          </svg>
+          <span class="navbar__wordmark">Al Amjad Perfumes</span>
+        </a>
+
+        <div class="navbar__right">
+          <ul class="navbar__links">
+            <li><a href="#our-story" class="navbar__link">Our Story</a></li>
+            <li><a href="#contact" class="navbar__link">Contact</a></li>
+          </ul>
+
+          <div class="navbar__actions">
+            <button
+              type="button"
+              class="icon-btn"
+              id="search-open"
+              aria-label="Search fragrances and ingredients"
+              aria-expanded="false"
+              aria-controls="search-overlay"
+            >
+              <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                <circle cx="11" cy="11" r="7.5"></circle>
+                <line x1="16.5" y1="16.5" x2="21" y2="21"></line>
+              </svg>
+            </button>
+
+            <button
+              type="button"
+              class="icon-btn"
+              id="bag-open"
+              aria-label="Open shopping bag"
+              aria-expanded="false"
+              aria-controls="bag-overlay"
+            >
+              <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                <path d="M6 8h12l1 13H5L6 8z"></path>
+                <path d="M9 8V6a3 3 0 0 1 6 0v2"></path>
+              </svg>
+              <span class="bag-count" id="bag-count" hidden>0</span>
+            </button>
+          </div>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- C. Hero Section -->
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="hero__media">
+        <img
+          src="./assets/images/hero-perfume.jpg"
+          alt="Sculptural cut-crystal Al Amjad perfume flacon with brushed gold cap illuminated in deep forest green studio light"
+          class="hero__img"
+          width="1600"
+          height="900"
+          fetchpriority="high"
+        >
+        <div class="hero__overlay" aria-hidden="true"></div>
+      </div>
+
+      <div class="container hero__container">
+        <div class="hero__content">
+          <p class="hero__eyebrow eyebrow eyebrow--gold">
+            <span class="hero__eyebrow-line" aria-hidden="true"></span>
+            The Art of Arabian Perfumery
+          </p>
+          <h1 class="hero__title" id="hero-title">
+            Scents That Leave a <em>Legacy.</em>
+          </h1>
+          <p class="hero__subtitle">
+            Discover timeless fragrances crafted to embody elegance, depth, and the essence of luxury.
+          </p>
+          <div class="hero__actions">
+            <a href="#collections" class="btn btn--gold">Explore Collection</a>
+            <a href="#our-story" class="btn btn--outline-light">Discover Our Story</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- D. Featured Collections -->
+    <section class="collections" id="collections" aria-labelledby="collections-heading">
+      <div class="container">
+        <header class="section-header reveal">
+          <p class="eyebrow">Curated Chapters</p>
+          <h2 class="section-heading" id="collections-heading">Discover Our Collections</h2>
+          <p class="section-subtitle">Find a fragrance that speaks your essence.</p>
+          <div class="gold-rule" aria-hidden="true"></div>
+        </header>
+
+        <div class="collections__grid">
+          <article class="collection-block reveal">
+            <div class="collection-block__media">
+              <img
+                src="./assets/images/collection-oud.jpg"
+                alt="Smoked glass bottle from the Oud Collection beside raw agarwood chips and curling incense smoke"
+                class="collection-block__img"
+                loading="lazy"
+                width="900"
+                height="1200"
+              >
+              <div class="collection-block__scrim" aria-hidden="true"></div>
+              <div class="collection-block__frame" aria-hidden="true"></div>
+              <div class="collection-block__overlay-body">
+                <span class="collection-block__num">Collection 01</span>
+                <h3 class="collection-block__title">Oud Collection</h3>
+                <p class="collection-block__desc">
+                  Deep, rich, intense, and unmistakably sophisticated — aged agarwood compositions shaped in shadow and smoke.
+                </p>
+                <a href="#best-sellers" class="text-link collection-block__cta" data-filter-target="oud">
+                  Explore Oud
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                    <polyline points="13 6 19 12 13 18"></polyline>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="collection-block collection-block--offset reveal">
+            <div class="collection-block__media">
+              <img
+                src="./assets/images/collection-signature.jpg"
+                alt="Minimalist architectural glass flacon from the Signature Collection on travertine stone in warm sunlight"
+                class="collection-block__img"
+                loading="lazy"
+                width="900"
+                height="1200"
+              >
+              <div class="collection-block__scrim" aria-hidden="true"></div>
+              <div class="collection-block__frame" aria-hidden="true"></div>
+              <div class="collection-block__overlay-body">
+                <span class="collection-block__num">Collection 02</span>
+                <h3 class="collection-block__title">Signature Collection</h3>
+                <p class="collection-block__desc">
+                  Elegant, versatile, and timeless — sunlit extraits designed to settle effortlessly into everyday poise.
+                </p>
+                <a href="#best-sellers" class="text-link collection-block__cta" data-filter-target="signature">
+                  Explore Signature
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                    <polyline points="13 6 19 12 13 18"></polyline>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="collection-block reveal">
+            <div class="collection-block__media">
+              <img
+                src="./assets/images/collection-arabian.jpg"
+                alt="Amber-toned flacon from the Arabian Collection resting beside golden resin and mashrabiya light patterns"
+                class="collection-block__img"
+                loading="lazy"
+                width="900"
+                height="1200"
+              >
+              <div class="collection-block__scrim" aria-hidden="true"></div>
+              <div class="collection-block__frame" aria-hidden="true"></div>
+              <div class="collection-block__overlay-body">
+                <span class="collection-block__num">Collection 03</span>
+                <h3 class="collection-block__title">Arabian Collection</h3>
+                <p class="collection-block__desc">
+                  Inspired by traditional Arabian fragrance culture — warm amber, gilded spice, richness, and living heritage.
+                </p>
+                <a href="#best-sellers" class="text-link collection-block__cta" data-filter-target="arabian">
+                  Explore Arabian
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                    <polyline points="13 6 19 12 13 18"></polyline>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- E. Best Sellers -->
+    <section class="best-sellers" id="best-sellers" aria-labelledby="bestsellers-heading">
+      <div class="container">
+        <header class="section-header reveal">
+          <p class="eyebrow">House Icons</p>
+          <h2 class="section-heading" id="bestsellers-heading">Our Signature Fragrances</h2>
+          <p class="section-subtitle">Exceptional scents. Unforgettable impressions.</p>
+
+          <div class="filter-bar" role="group" aria-label="Filter fragrances by collection">
+            <button type="button" class="filter-btn is-active" data-filter="all">All Creations</button>
+            <button type="button" class="filter-btn" data-filter="oud">Oud</button>
+            <button type="button" class="filter-btn" data-filter="signature">Signature</button>
+            <button type="button" class="filter-btn" data-filter="arabian">Arabian</button>
+          </div>
+        </header>
+
+        <div class="products__grid" id="products-grid">
+          <article class="product-card reveal" data-collection="oud">
+            <div class="product-card__media">
+              <img
+                src="./assets/images/product-royal-oud.jpg"
+                alt="Royal Oud deep forest green glass perfume bottle with brushed gold cap on travertine stone"
+                class="product-card__img"
+                loading="lazy"
+                width="900"
+                height="1200"
+              >
+              <span class="product-card__tag">Oud Collection</span>
+            </div>
+            <div class="product-card__body">
+              <div class="product-card__top">
+                <h3 class="product-card__title">Royal Oud</h3>
+                <span class="product-card__price">&#8377;8,950</span>
+              </div>
+              <p class="product-card__notes">
+                Aged Cambodian agarwood, smoked saffron threads, and dry Atlas cedarwood.
+              </p>
+              <p class="product-card__meta">Extrait de Parfum &middot; 100 ml</p>
+              <div class="product-card__actions">
+                <button type="button" class="btn btn--outline-dark btn--sm product-card__btn" data-product-id="royal-oud">
+                  View Product
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card reveal" data-collection="arabian">
+            <div class="product-card__media">
+              <img
+                src="./assets/images/product-amber-majesty.jpg"
+                alt="Amber Majesty faceted crystal perfume bottle glowing with honey-amber fragrance on travertine stone"
+                class="product-card__img"
+                loading="lazy"
+                width="900"
+                height="1200"
+              >
+              <span class="product-card__tag">Arabian Collection</span>
+            </div>
+            <div class="product-card__body">
+              <div class="product-card__top">
+                <h3 class="product-card__title">Amber Majesty</h3>
+                <span class="product-card__price">&#8377;7,800</span>
+              </div>
+              <p class="product-card__notes">
+                Molten golden labdanum resin, toasted benzoin, and warm desert myrrh.
+              </p>
+              <p class="product-card__meta">Extrait de Parfum &middot; 100 ml</p>
+              <div class="product-card__actions">
+                <button type="button" class="btn btn--outline-dark btn--sm product-card__btn" data-product-id="amber-majesty">
+                  View Product
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card reveal" data-collection="signature">
+            <div class="product-card__media">
+              <img
+                src="./assets/images/product-musk-essence.jpg"
+                alt="Musk Essence frosted champagne ivory glass perfume flacon with tall gold cap on travertine stone"
+                class="product-card__img"
+                loading="lazy"
+                width="900"
+                height="1200"
+              >
+              <span class="product-card__tag">Signature Collection</span>
+            </div>
+            <div class="product-card__body">
+              <div class="product-card__top">
+                <h3 class="product-card__title">Musk Essence</h3>
+                <span class="product-card__price">&#8377;6,900</span>
+              </div>
+              <p class="product-card__notes">
+                Velvety white botanical musk, Florentine iris butter, and sunlit sandalwood.
+              </p>
+              <p class="product-card__meta">Extrait de Parfum &middot; 100 ml</p>
+              <div class="product-card__actions">
+                <button type="button" class="btn btn--outline-dark btn--sm product-card__btn" data-product-id="musk-essence">
+                  View Product
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card reveal" data-collection="oud arabian">
+            <div class="product-card__media">
+              <img
+                src="./assets/images/product-midnight-arabian.jpg"
+                alt="Midnight Arabian dark obsidian emerald smoked glass perfume bottle with geometric gold cap"
+                class="product-card__img"
+                loading="lazy"
+                width="900"
+                height="1200"
+              >
+              <span class="product-card__tag">Arabian &amp; Oud</span>
+            </div>
+            <div class="product-card__body">
+              <div class="product-card__top">
+                <h3 class="product-card__title">Midnight Arabian</h3>
+                <span class="product-card__price">&#8377;9,400</span>
+              </div>
+              <p class="product-card__notes">
+                Nocturnal Taif rose, crushed black cardamom, smoky oud heart, and incense.
+              </p>
+              <p class="product-card__meta">Extrait de Parfum &middot; 100 ml</p>
+              <div class="product-card__actions">
+                <button type="button" class="btn btn--outline-dark btn--sm product-card__btn" data-product-id="midnight-arabian">
+                  View Product
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- F. Brand Story Section -->
+    <section class="story" id="our-story" aria-labelledby="story-heading">
+      <div class="container">
+        <div class="story__grid">
+          <div class="story__media reveal">
+            <div class="story__img-wrap">
+              <img
+                src="./assets/images/brand-story.jpg"
+                alt="Al Amjad Perfumes master atelier workbench with apothecary oil bottles, raw oud wood, amber resin, rose petals, and brass tools"
+                class="story__img"
+                loading="lazy"
+                width="900"
+                height="1200"
+              >
+            </div>
+          </div>
+
+          <div class="story__content reveal">
+            <p class="eyebrow">Heritage &amp; Philosophy</p>
+            <h2 class="section-heading story__title" id="story-heading">
+              More Than a Fragrance. A Legacy.
+            </h2>
+            <div class="gold-rule" aria-hidden="true"></div>
+            <p class="story__copy">
+              At Al Amjad Perfumes, fragrance is more than a scent — it is an expression of identity, culture, and timeless elegance. Inspired by the richness of Arabian perfumery and crafted for those who appreciate the extraordinary, every fragrance tells a story that lingers long after the moment.
+            </p>
+
+            <dl class="story__details">
+              <div>
+                <dt class="story__stat-label">Maceration</dt>
+                <dd class="story__stat-value">Small-Batch Aged</dd>
+              </div>
+              <div>
+                <dt class="story__stat-label">Concentration</dt>
+                <dd class="story__stat-value">Pure Extrait Oils</dd>
+              </div>
+            </dl>
+
+            <div class="story__cta">
+              <a href="#craftsmanship" class="btn btn--green">Discover Our Heritage</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- G. Fragrance Experience / Ingredients Section -->
+    <section class="craftsmanship" id="craftsmanship" aria-labelledby="craftsmanship-heading">
+      <div class="container">
+        <header class="section-header section-header--left reveal">
+          <p class="eyebrow">The Raw Palette</p>
+          <h2 class="section-heading" id="craftsmanship-heading">Nature's Finest. Crafted Into Art.</h2>
+          <p class="section-subtitle">
+            Each raw material is selected at peak harvest and rested in glass vessels until its character deepens into pure stillness.
+          </p>
+          <div class="gold-rule" aria-hidden="true"></div>
+        </header>
+
+        <div class="atelier">
+          <div class="atelier__visual reveal">
+            <div class="atelier__frame">
+              <img
+                src="./assets/images/ing-oud.jpg"
+                alt="Resinous dark agarwood oud heartwood pieces with delicate smoke in warm golden light"
+                class="atelier__img"
+                id="atelier-active-img"
+                loading="lazy"
+                width="900"
+                height="1200"
+              >
+            </div>
+            <div class="atelier__caption">
+              <span class="atelier__caption-origin" id="atelier-origin">Assam &amp; Cambodia &middot; Heartwood Distillation</span>
+              <span class="atelier__caption-note" id="atelier-profile">Deep, Smoky, Sacred</span>
+            </div>
+          </div>
+
+          <div class="atelier__list reveal" role="tablist" aria-label="Signature fragrance ingredients">
+            <article class="ingredient-row is-active" data-ingredient="oud">
+              <button
+                type="button"
+                class="ingredient-row__trigger"
+                aria-expanded="true"
+                data-img="./assets/images/ing-oud.jpg"
+                data-alt="Resinous dark agarwood oud heartwood pieces with delicate smoke in warm golden light"
+                data-origin="Assam & Cambodia · Heartwood Distillation"
+                data-profile="Deep, Smoky, Sacred"
+              >
+                <span class="ingredient-row__num">01</span>
+                <span class="ingredient-row__name">Oud</span>
+                <span class="ingredient-row__family">Woody Resin</span>
+              </button>
+              <div class="ingredient-row__panel">
+                <div class="ingredient-row__inner">
+                  <img
+                    src="./assets/images/ing-oud.jpg"
+                    alt="Resinous dark agarwood oud heartwood"
+                    class="ingredient-row__thumb"
+                    loading="lazy"
+                  >
+                  <p class="ingredient-row__desc">
+                    Known as liquid gold across the Arabian Peninsula, our aged agarwood delivers velvet smoke, warm leather, and a grounding depth that evolves on skin for hours.
+                  </p>
+                </div>
+              </div>
+            </article>
+
+            <article class="ingredient-row" data-ingredient="amber">
+              <button
+                type="button"
+                class="ingredient-row__trigger"
+                aria-expanded="false"
+                data-img="./assets/images/ing-amber.jpg"
+                data-alt="Translucent golden amber resin stones catching chiaroscuro sunlight on warm sandstone"
+                data-origin="Andalusian Labdanum & Benzoin · Warm Accord"
+                data-profile="Luminous, Balsamic, Golden"
+              >
+                <span class="ingredient-row__num">02</span>
+                <span class="ingredient-row__name">Amber</span>
+                <span class="ingredient-row__family">Balsamic Accord</span>
+              </button>
+              <div class="ingredient-row__panel">
+                <div class="ingredient-row__inner">
+                  <img
+                    src="./assets/images/ing-amber.jpg"
+                    alt="Translucent golden amber resin stones"
+                    class="ingredient-row__thumb"
+                    loading="lazy"
+                  >
+                  <p class="ingredient-row__desc">
+                    A sculpted blend of sun-warmed labdanum tears, vanilla-tinged benzoin, and resinous myrrh that wraps every composition in a glowing honeyed aura.
+                  </p>
+                </div>
+              </div>
+            </article>
+
+            <article class="ingredient-row" data-ingredient="musk">
+              <button
+                type="button"
+                class="ingredient-row__trigger"
+                aria-expanded="false"
+                data-img="./assets/images/ing-musk.jpg"
+                data-alt="Botanical white musk crystals and ivory silk beside a warm travertine bowl"
+                data-origin="Botanical Ambrette & White Musk · Pure Fixative"
+                data-profile="Intimate, Silken, Lingering"
+              >
+                <span class="ingredient-row__num">03</span>
+                <span class="ingredient-row__name">Musk</span>
+                <span class="ingredient-row__family">Botanical Fixative</span>
+              </button>
+              <div class="ingredient-row__panel">
+                <div class="ingredient-row__inner">
+                  <img
+                    src="./assets/images/ing-musk.jpg"
+                    alt="Botanical white musk crystals and ivory silk"
+                    class="ingredient-row__thumb"
+                    loading="lazy"
+                  >
+                  <p class="ingredient-row__desc">
+                    Clean, luminous, and skin-like. Our botanical musk anchor softens bold spices and anchors fleeting florals so the dry-down feels effortlessly intimate.
+                  </p>
+                </div>
+              </div>
+            </article>
+
+            <article class="ingredient-row" data-ingredient="rose">
+              <button
+                type="button"
+                class="ingredient-row__trigger"
+                aria-expanded="false"
+                data-img="./assets/images/ing-rose.jpg"
+                data-alt="Velvety deep crimson Taif and Damask rose blossoms with dew droplets on dark emerald marble"
+                data-origin="Taif Mountains & Isparta · Dawn Harvest"
+                data-profile="Velvety, Honeyed, Opulent"
+              >
+                <span class="ingredient-row__num">04</span>
+                <span class="ingredient-row__name">Rose</span>
+                <span class="ingredient-row__family">Mountain Floral</span>
+              </button>
+              <div class="ingredient-row__panel">
+                <div class="ingredient-row__inner">
+                  <img
+                    src="./assets/images/ing-rose.jpg"
+                    alt="Deep crimson Taif and Damask rose petals"
+                    class="ingredient-row__thumb"
+                    loading="lazy"
+                  >
+                  <p class="ingredient-row__desc">
+                    Hand-gathered before sunrise in cool mountain air and copper-distilled immediately, bringing lush crimson richness without overpowering sweetness.
+                  </p>
+                </div>
+              </div>
+            </article>
+
+            <article class="ingredient-row" data-ingredient="saffron">
+              <button
+                type="button"
+                class="ingredient-row__trigger"
+                aria-expanded="false"
+                data-img="./assets/images/ing-saffron.jpg"
+                data-alt="Vivid crimson saffron stigmas spilling from a brushed gold vessel onto limestone"
+                data-origin="High-Altitude Crimson Stigmas · Spice Infusion"
+                data-profile="Radiant, Leathery, Spiced"
+              >
+                <span class="ingredient-row__num">05</span>
+                <span class="ingredient-row__name">Saffron</span>
+                <span class="ingredient-row__family">Precious Spice</span>
+              </button>
+              <div class="ingredient-row__panel">
+                <div class="ingredient-row__inner">
+                  <img
+                    src="./assets/images/ing-saffron.jpg"
+                    alt="Crimson saffron stigmas in brushed gold vessel"
+                    class="ingredient-row__thumb"
+                    loading="lazy"
+                  >
+                  <p class="ingredient-row__desc">
+                    Delicate crimson threads lending a shimmering metallic-spice opening and warm suede elegance that pairs effortlessly with dark oud and rose.
+                  </p>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- H. Testimonials -->
+    <section class="testimonials" aria-labelledby="testimonials-heading">
+      <div class="container">
+        <header class="section-header reveal">
+          <p class="eyebrow eyebrow--gold">Patron Reflections</p>
+          <h2 class="section-heading section-heading--light" id="testimonials-heading">Words That Stay</h2>
+          <div class="gold-rule" aria-hidden="true"></div>
+        </header>
+
+        <div class="testimonials__grid reveal">
+          <figure class="quote-block">
+            <div>
+              <p class="quote-block__mark" aria-hidden="true">&ldquo;</p>
+              <blockquote class="quote-block__text">
+                A fragrance that feels effortlessly luxurious. The scent stays with you long after you leave.
+              </blockquote>
+            </div>
+            <figcaption class="quote-block__author">Aarav S. &middot; Mumbai</figcaption>
+          </figure>
+
+          <figure class="quote-block">
+            <div>
+              <p class="quote-block__mark" aria-hidden="true">&ldquo;</p>
+              <blockquote class="quote-block__text">
+                Beautifully crafted fragrances with a depth and character I have never experienced before.
+              </blockquote>
+            </div>
+            <figcaption class="quote-block__author">Zoya K. &middot; Dubai</figcaption>
+          </figure>
+
+          <figure class="quote-block">
+            <div>
+              <p class="quote-block__mark" aria-hidden="true">&ldquo;</p>
+              <blockquote class="quote-block__text">
+                Al Amjad has become a part of my signature.
+              </blockquote>
+            </div>
+            <figcaption class="quote-block__author">Rohan M. &middot; New Delhi</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- I. Newsletter Section -->
+    <section class="newsletter" id="newsletter" aria-labelledby="newsletter-heading">
+      <div class="container">
+        <div class="newsletter__inner reveal">
+          <p class="eyebrow">Private Correspondence</p>
+          <h2 class="section-heading" id="newsletter-heading">Enter the World of Al Amjad</h2>
+          <p class="newsletter__copy">
+            Be the first to discover new fragrances, exclusive collections, and stories of craftsmanship.
+          </p>
+
+          <form class="newsletter__form" id="newsletter-form" novalidate>
+            <label for="newsletter-email" class="sr-only">Email address</label>
+            <div class="newsletter__row">
+              <input
+                type="email"
+                id="newsletter-email"
+                name="email"
+                class="newsletter__input"
+                placeholder="Enter your email address"
+                autocomplete="email"
+                required
+              >
+              <button type="submit" class="btn btn--green">Subscribe</button>
+            </div>
+            <p class="newsletter__feedback" id="newsletter-feedback" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- J. Footer -->
+  <footer class="site-footer" id="contact">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <a href="#home" class="footer__brand" aria-label="Al Amjad Perfumes">
+            <img
+              src="./assets/images/brand-seal.png"
+              alt="Al Amjad Perfumes gold calligraphy emblem"
+              class="footer__seal"
+              width="56"
+              height="56"
+              loading="lazy"
+            >
+            <span class="footer__wordmark">Al Amjad Perfumes</span>
+          </a>
+          <p class="footer__statement">
+            An Arabian perfume house dedicated to rare raw ingredients, unhurried maceration, and fragrances shaped to endure in memory.
+          </p>
+          <div class="footer__socials" aria-label="Social media">
+            <a href="#contact" class="social-link" aria-label="Al Amjad Perfumes on Instagram">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                <rect x="3" y="3" width="18" height="18" rx="4"></rect>
+                <circle cx="12" cy="12" r="4"></circle>
+                <circle cx="17.5" cy="6.5" r="0.8" fill="currentColor" stroke="none"></circle>
+              </svg>
+            </a>
+            <a href="#contact" class="social-link" aria-label="Al Amjad Perfumes on Facebook">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                <path d="M15 3h-3a4 4 0 0 0-4 4v3H5v4h3v7h4v-7h3l1-4h-4V7a1 1 0 0 1 1-1h3V3z"></path>
+              </svg>
+            </a>
+            <a href="#contact" class="social-link" aria-label="Al Amjad Perfumes on X">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                <path d="M4 4l16 16M20 4L4 20"></path>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <div>
+          <h2 class="footer__heading">Quick Links</h2>
+          <ul class="footer__links">
+            <li><a href="#home" class="footer__link">Home</a></li>
+            <li><a href="#collections" class="footer__link">Collections</a></li>
+            <li><a href="#best-sellers" class="footer__link">Best Sellers</a></li>
+            <li><a href="#our-story" class="footer__link">Our Story</a></li>
+            <li><a href="#craftsmanship" class="footer__link">Craftsmanship</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h2 class="footer__heading">Collections</h2>
+          <ul class="footer__links">
+            <li><a href="#best-sellers" class="footer__link" data-filter-target="oud">Oud Collection</a></li>
+            <li><a href="#best-sellers" class="footer__link" data-filter-target="signature">Signature Collection</a></li>
+            <li><a href="#best-sellers" class="footer__link" data-filter-target="arabian">Arabian Collection</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h2 class="footer__heading">Maison Concierge</h2>
+          <p class="footer__contact-item">Flagship Salon &middot; Kala Ghoda, Mumbai</p>
+          <p class="footer__contact-item">concierge@alamjadperfumes.com</p>
+          <p class="footer__contact-item">+91 22 4000 0198</p>
+          <a href="#newsletter" class="btn btn--outline-light btn--sm footer__cta">Join the Guestlist</a>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <p>&copy; <span id="footer-year">2026</span> Al Amjad Perfumes. All rights reserved.</p>
+        <p>Crafted in the Tradition of Arabian Perfumery</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-nav" id="mobile-nav" role="dialog" aria-modal="true" aria-label="Mobile navigation" aria-hidden="true">
+    <div class="mobile-nav__backdrop" data-close="mobile-nav"></div>
+    <div class="mobile-nav__panel">
+      <div>
+        <div class="mobile-nav__header">
+          <span class="mobile-nav__title">Al Amjad</span>
+          <button type="button" class="icon-btn" id="mobile-menu-close" aria-label="Close navigation menu">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+              <line x1="5" y1="5" x2="19" y2="19"></line>
+              <line x1="19" y1="5" x2="5" y2="19"></line>
+            </svg>
+          </button>
+        </div>
+
+        <ul class="mobile-nav__list">
+          <li><a href="#home" class="mobile-nav__link">Home</a></li>
+          <li><a href="#collections" class="mobile-nav__link">Collections</a></li>
+          <li><a href="#best-sellers" class="mobile-nav__link">Best Sellers</a></li>
+          <li><a href="#our-story" class="mobile-nav__link">Our Story</a></li>
+          <li><a href="#contact" class="mobile-nav__link">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="mobile-nav__footer">
+        <p>concierge@alamjadperfumes.com</p>
+        <p>+91 22 4000 0198</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Search Overlay -->
+  <div class="overlay search-overlay" id="search-overlay" role="dialog" aria-modal="true" aria-label="Search Al Amjad Perfumes" aria-hidden="true">
+    <div class="overlay__backdrop" data-close="search"></div>
+    <div class="search-panel">
+      <div class="search-panel__inner">
+        <div class="search-panel__top">
+          <span class="eyebrow">Search the House</span>
+          <button type="button" class="icon-btn" id="search-close" aria-label="Close search" style="color: var(--green);">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+              <line x1="5" y1="5" x2="19" y2="19"></line>
+              <line x1="19" y1="5" x2="5" y2="19"></line>
+            </svg>
+          </button>
+        </div>
+
+        <form class="search-panel__form" id="search-form" onsubmit="return false;">
+          <label for="search-input" class="sr-only">Search fragrances, notes, or ingredients</label>
+          <input
+            type="search"
+            id="search-input"
+            class="search-panel__input"
+            placeholder="Search Royal Oud, Amber, Rose, Saffron..."
+            autocomplete="off"
+          >
+        </form>
+
+        <div class="search-results" id="search-results" aria-live="polite"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Product Quick View Modal -->
+  <div class="overlay modal-overlay" id="product-modal-overlay" role="dialog" aria-modal="true" aria-labelledby="modal-product-title" aria-hidden="true">
+    <div class="overlay__backdrop" data-close="product-modal"></div>
+    <article class="product-modal">
+      <button type="button" class="product-modal__close" id="modal-close" aria-label="Close product details">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+          <line x1="5" y1="5" x2="19" y2="19"></line>
+          <line x1="19" y1="5" x2="5" y2="19"></line>
+        </svg>
+      </button>
+
+      <div class="product-modal__media">
+        <img src="./assets/images/product-royal-oud.jpg" alt="" class="product-modal__img" id="modal-product-img" loading="lazy">
+      </div>
+
+      <div class="product-modal__body">
+        <p class="eyebrow" id="modal-product-collection">Oud Collection</p>
+        <h3 class="product-modal__title" id="modal-product-title">Royal Oud</h3>
+        <p class="product-modal__price" id="modal-product-price">&#8377;8,950 &middot; 100 ml Extrait de Parfum</p>
+        <p class="product-modal__desc" id="modal-product-desc"></p>
+
+        <dl class="notes-pyramid">
+          <div class="notes-pyramid__row">
+            <dt class="notes-pyramid__label">Top Notes</dt>
+            <dd id="modal-notes-top"></dd>
+          </div>
+          <div class="notes-pyramid__row">
+            <dt class="notes-pyramid__label">Heart Notes</dt>
+            <dd id="modal-notes-heart"></dd>
+          </div>
+          <div class="notes-pyramid__row">
+            <dt class="notes-pyramid__label">Base Notes</dt>
+            <dd id="modal-notes-base"></dd>
+          </div>
+        </dl>
+
+        <div class="product-modal__actions">
+          <button type="button" class="btn btn--green" id="modal-add-bag">Add to Bag (Demo)</button>
+          <p class="product-modal__disclaimer">
+            Visual showcase preview — no live inventory or payment checkout is connected.
+          </p>
+        </div>
+      </div>
+    </article>
+  </div>
+
+  <!-- Shopping Bag Drawer (Static Demo) -->
+  <aside class="overlay bag-overlay" id="bag-overlay" role="dialog" aria-modal="true" aria-label="Shopping bag preview" aria-hidden="true">
+    <div class="overlay__backdrop" data-close="bag"></div>
+    <div class="bag-drawer">
+      <div class="bag-drawer__header">
+        <h2 class="bag-drawer__title">Your Selection</h2>
+        <button type="button" class="icon-btn" id="bag-close" aria-label="Close shopping bag" style="color: var(--green);">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+            <line x1="5" y1="5" x2="19" y2="19"></line>
+            <line x1="19" y1="5" x2="5" y2="19"></line>
+          </svg>
+        </button>
+      </div>
+
+      <p class="bag-drawer__notice">
+        Static Showcase Demo &mdash; Bag preview only (no live checkout or orders).
+      </p>
+
+      <div class="bag-drawer__body" id="bag-body"></div>
+
+      <div class="bag-drawer__footer" id="bag-footer">
+        <div class="bag-subtotal">
+          <span class="bag-subtotal__label">Estimated Subtotal</span>
+          <span class="bag-subtotal__value" id="bag-subtotal">&#8377;0</span>
+        </div>
+        <button type="button" class="btn btn--gold" id="bag-demo-checkout" style="width: 100%; margin-top: 0.75rem;">
+          Continue Preview (Demo)
+        </button>
+        <p class="bag-demo-msg" id="bag-demo-msg" hidden>
+          This is a static showcase preview of Al Amjad Perfumes. Online ordering and payment processing are not connected.
+        </p>
+      </div>
+    </div>
+  </aside>
+
+  <script src="./js/main.js" defer></script>
+</body>
+</html>
